@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>H&S Group – Holding marocaine</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#fff;--card:#f5f6fa;--ink:#1d2142;--mute:#6b6f7a;--line:#e1e4ee;--acc:#2c4e94;--deep:#1d2142;--on-deep:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1124;--card:#171b35;--ink:#eef1f8;--mute:#9da3b8;--line:#272d4d;--acc:#6f93d6;--deep:#090b1a;--on-deep:#fff}}
+:root[data-theme="dark"]{--bg:#0e1124;--card:#171b35;--ink:#eef1f8;--mute:#9da3b8;--line:#272d4d;--acc:#6f93d6;--deep:#090b1a;--on-deep:#fff}
+.hero,.stats,footer{--acc:#8fb0ee}.hero .btn:not(.o){color:#1d2142}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,Arial,sans-serif}
+h1,h2,h3{font-family:Sora,Inter,system-ui,sans-serif;line-height:1.15}
+a{color:inherit;text-decoration:none}
+.w{max-width:1120px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:inline-flex;flex-direction:column;align-items:center;line-height:1}.logo .m{font:700 30px Georgia,'Times New Roman',serif}.logo i{font-style:normal;color:var(--acc)}.logo b{font:500 8px Inter,sans-serif;letter-spacing:.7em;color:#8a8d93;margin-top:4px;padding-left:.7em}
+nav{display:flex;gap:26px;font-size:14px;font-weight:500}nav a:hover{color:var(--acc)}
+.btn{display:inline-block;background:var(--acc);color:#fff;font-weight:600;padding:12px 24px;border-radius:99px;font-size:14px}
+.btn.o{background:none;border:1px solid currentColor;color:inherit}
+#tg{background:none;border:1px solid var(--line);color:var(--ink);border-radius:99px;width:38px;height:38px;cursor:pointer}
+@media(max-width:820px){nav{display:none}}
+.hero{background:var(--deep);color:var(--on-deep);position:relative;overflow:hidden;padding:110px 0 90px}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(600px 400px at 85% 20%,rgba(70,110,200,.38),transparent),radial-gradient(500px 400px at 10% 100%,rgba(60,110,190,.25),transparent)}
+.hero .w{position:relative}
+.tag{color:var(--acc);font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+.hero h1{font-size:clamp(34px,6vw,64px);max-width:800px;letter-spacing:-1.5px}.hero h1 span{color:var(--acc)}
+.hero p{max-width:620px;margin:22px 0 32px;opacity:.82;font-size:18px}
+.hero .btn+.btn{margin-left:10px}
+section{padding:84px 0}
+h2{font-size:clamp(26px,4vw,40px);letter-spacing:-.8px;margin-bottom:14px}
+.lead{color:var(--mute);max-width:640px;margin-bottom:38px}
+.about{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;margin-bottom:16px}
+.panel h3{font-size:18px;margin-bottom:8px;color:var(--acc)}.panel p{color:var(--mute);font-size:15px}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:var(--acc)}
+.art{height:150px;display:grid;place-items:center;color:#fff}
+.art svg{width:64px;height:64px;stroke:#fff;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.card .b{padding:22px}.card h3{font-size:19px;margin-bottom:8px}.card p{color:var(--mute);font-size:14.5px}
+.more{display:inline-block;margin-top:14px;color:var(--acc);font-weight:600;font-size:14px}
+.stats{background:var(--deep);color:var(--on-deep)}
+.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:30px;text-align:center}
+.sg b{display:block;font:800 clamp(38px,6vw,58px) Sora,sans-serif;color:var(--acc)}.sg span{opacity:.75;font-size:14px}
+.pres{display:grid;grid-template-columns:300px 1fr;gap:50px;align-items:center}
+.ph{aspect-ratio:4/5;border-radius:24px;background:linear-gradient(160deg,#1c3557,#0d1b2a);display:grid;place-items:center;color:#8fb0ee;font:800 90px Sora,sans-serif;border:1px solid var(--line)}
+blockquote{font:700 clamp(20px,3vw,28px)/1.35 Sora,sans-serif;border-left:4px solid var(--acc);padding-left:20px;margin:14px 0 20px}
+.pres p{color:var(--mute);margin-bottom:12px;font-size:15px}.sig{font-weight:700;color:var(--ink)!important}
+@media(max-width:820px){.pres{grid-template-columns:1fr}.ph{max-width:240px}}
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
+.n{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.n small{color:var(--acc);font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.n h3{font-size:17px;margin:8px 0}.n p{color:var(--mute);font-size:14px}
+.logos{display:flex;flex-wrap:wrap;gap:12px}
+.logos span{border:1px solid var(--line);background:var(--card);padding:12px 22px;border-radius:99px;font:700 14px Sora,sans-serif;color:var(--mute)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.map{min-height:280px;border-radius:20px;border:1px solid var(--line);background:repeating-linear-gradient(45deg,var(--card),var(--card) 14px,var(--bg) 14px,var(--bg) 28px);display:grid;place-items:center;text-align:center;padding:20px}
+.ci p{margin:10px 0;color:var(--mute)}.ci b{color:var(--ink)}
+@media(max-width:820px){.contact{grid-template-columns:1fr}}
+footer{background:var(--deep);color:var(--on-deep);padding:56px 0 30px;font-size:14px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:30px}
+footer h4{color:var(--acc);margin-bottom:12px;font:700 14px Sora,sans-serif}footer li{list-style:none;margin:7px 0;opacity:.8}footer ul{padding:0}
+.cp{border-top:1px solid #ffffff22;margin-top:34px;padding-top:20px;opacity:.6;font-size:13px}
+@media(max-width:820px){.fg{grid-template-columns:1fr 1fr}}
+.hero{background:linear-gradient(rgba(29,33,66,.84),rgba(29,33,66,.84)),url(https://hns.ma/wp-content/uploads/2025/07/hs-convention-annuelle-2.jpg) center/cover}.art{height:190px}.n img{width:100%;height:170px;object-fit:cover;border-radius:12px;margin-bottom:14px}</style>
+</head>
+<body>
+<header><div class="w nav">
+<a class="logo" href="#top"><span class="m">H<i>&amp;</i>S</span><b>GROUP</b></a>
+<nav><a href="#groupe">Groupe</a><a href="#secteurs">Secteurs d’activités</a><a href="#president">Mot du président</a><a href="#actus">Actualités</a><a href="#contact">Contact</a></nav>
+<div style="display:flex;gap:10px;align-items:center"><button id="tg" aria-label="Thème">◐</button><a class="btn" href="#contact">Contact</a></div>
+</div></header>
+
+<div class="hero" id="top"><div class="w">
+<div class="tag">Holding marocaine depuis 2005</div>
+<h1>Des activités stratégiques au service d’un <span>Maroc prospère</span> et durable.</h1>
+<p>H&amp;S Group structure, développe et fait croître des entreprises à fort potentiel à travers sa stratégie « Build &amp; Run ».</p>
+<a class="btn" href="#secteurs">Nos secteurs</a><a class="btn o" href="#groupe">Qui sommes-nous ?</a>
+</div></div>
+
+<section id="groupe"><div class="w about">
+<div><div class="tag">À propos du groupe</div><h2>Qui sommes-nous ?</h2>
+<p class="lead" style="margin-bottom:22px">Créée en 2005, H&amp;S Group s’est rapidement imposée comme l’une des forces motrices de l’économie marocaine. Avec une dynamique d’investissement visionnaire, un track record d’exception et une stratégie axée sur l’excellence et l’innovation, la holding opère dans six domaines stratégiques : industrie, logistique, immobilier, fintech, retail et communication &amp; médias.</p>
+<a class="btn" href="#">En savoir plus</a></div>
+<div><div class="panel"><h3>Notre mission</h3><p>Structurer, développer et faire croître des entreprises à fort potentiel à travers une stratégie de « Build &amp; Run », fondée sur la création de valeur, la performance opérationnelle et la synergie entre nos verticales.</p></div>
+<div class="panel"><h3>Notre vision</h3><p>H&amp;S Group ambitionne de bâtir un groupe intégré capable de transformer des secteurs clés au Maroc. Grâce à son modèle Build &amp; Run et aux synergies entre ses verticales, le groupe crée des champions nationaux performants, générateurs de croissance durable et d’impact économique régional.</p></div></div>
+</div></section>
+
+<section id="secteurs" style="padding-top:0"><div class="w">
+<div class="tag">Nos secteurs d’activité</div><h2>Six pôles, une même ambition</h2>
+<p class="lead">H&amp;S Group déploie son expertise dans des secteurs clés tels que la distribution, la logistique, l’industrie, l’e-commerce, l’immobilier et la communication.</p>
+<div class="grid" id="sg"></div>
+</div></section>
+
+<section class="stats"><div class="w"><div class="sg">
+<div><b>40+</b><span>Sociétés</span></div><div><b>50+</b><span>Marques</span></div><div><b>3</b><span>Continents</span></div><div><b>1 000+</b><span>Collaborateurs</span></div><div><b>+20 %</b><span>Croissance annuelle du CA</span></div>
+</div></div></section>
+
+<section id="president"><div class="w pres">
+<div class="ph"><img src="https://hns.ma/wp-content/uploads/2025/07/moncef-belkhayat-2.png" alt="Moncef Belkhayat" style="width:100%;height:100%;object-fit:cover;border-radius:24px"></div>
+<div><div class="tag">Mot du président</div><h2>Moncef Belkhayat</h2>
+<blockquote>H&amp;S Group, c’est avant tout une grande famille, où chaque membre joue un rôle essentiel dans notre parcours réussi.</blockquote>
+<p>Depuis sa création en 2005, H&amp;S Group a connu une croissance remarquable, symbolisant l’efficacité de notre vision stratégique et notre aptitude exceptionnelle à devancer les tendances du marché. Notre chiffre d’affaires global témoigne de cette réussite, avec une augmentation impressionnante de 20 % annuellement. Aujourd’hui, notre holding englobe plus de 40 entreprises, supervisant des centaines de marques dans une multitude de secteurs.</p>
+<p>Notre empreinte s’étend désormais sur 3 continents, démontrant à la fois notre ambition et notre envergure à l’international. L’engagement sans faille et l’expertise de nos équipes sont le socle de notre vitalité.</p>
+<p>Par le biais de la Fondation Dislog, nous nous engageons activement à apporter une contribution positive à nos communautés et nos environnements. Nous continuerons d’œuvrer tous ensemble à construire un avenir prospère, éthique et durable.</p>
+<p class="sig">— Moncef Belkhayat, Président</p></div>
+</div></section>
+
+<section id="actus" style="padding-top:0"><div class="w">
+<div class="tag">Actualités</div><h2>Découvrez nos dernières actualités</h2>
+<p class="lead">Restez connecté aux temps forts de H&amp;S Group : initiatives, projets, partenariats et engagements.</p>
+<div class="news" id="nw"></div>
+</div></section>
+
+<section style="padding-top:0"><div class="w"><div class="tag">Nos filiales &amp; marques</div>
+<div class="logos"><span>Dislog Group</span><span>WB Africa</span><span>Kaya Immobilier</span><span>Gidna</span><span>Chari.ma</span><span>One Retail</span><span>La Voie Express Group</span></div></div></section>
+
+<section id="contact" style="padding-top:0"><div class="w contact">
+<div class="ci"><div class="tag">Notre office</div><h2>Casablanca</h2>
+<p><b>Adresse :</b> 409 Rte d’El Jadida, Casablanca, Maroc</p>
+<p><b>Email :</b> <a href="mailto:contact@hns.ma" style="color:var(--acc)">contact@hns.ma</a></p>
+<p><b>Horaires :</b> Lun–Ven, 9h00 – 17h00</p>
+<a class="btn" href="mailto:contact@hns.ma">Nous écrire</a></div>
+<a class="map" href="https://maps.app.goo.gl/dV7zTu5S8AQ8k23V9" target="_blank" rel="noopener"><div><div style="font-size:34px">📍</div><b>409 Rte d’El Jadida</b><br><span style="color:var(--mute)">Ouvrir dans Google Maps</span></div></a>
+</div></section>
+
+<footer><div class="w"><div class="fg">
+<div><div class="logo" style="margin-bottom:14px"><span class="m">H<i>&amp;</i>S</span><b>GROUP</b></div><p style="opacity:.75">Des activités stratégiques et complémentaires au service d’un Maroc prospère et durable.</p><p style="margin-top:12px"><a href="https://www.linkedin.com/company/h-s-invest-holding" target="_blank" rel="noopener" style="color:var(--acc)">LinkedIn →</a></p></div>
+<div><h4>Groupe</h4><ul><li>Présentation</li><li>Historique</li><li>Gouvernance</li><li>Capital Humain</li><li>Contactez-nous</li></ul></div>
+<div><h4>Nos métiers</h4><ul><li>Économie de la Vie</li><li>Logistique</li><li>Médias &amp; Presse</li><li>Immobilier &amp; Construction</li><li>Retail</li><li>Fintech</li></ul></div>
+<div><h4>Contactez-nous</h4><ul><li>contact@hns.ma</li><li>409 Rte d’El Jadida, Casablanca, Maroc</li><li>www.hns.ma</li></ul></div>
+</div><div class="cp">© 2025 Tous droits réservés – H&amp;S Invest Holding</div></div></footer>
+
+<script>
+var I={
+retail:'<svg viewBox="0 0 64 64"><path d="M8 24l4-14h40l4 14M8 24h48v6a8 8 0 0 1-16 0 8 8 0 0 1-16 0 8 8 0 0 1-16 0zM12 38v16h40V38"/></svg>',
+immo:'<svg viewBox="0 0 64 64"><path d="M10 56V20l22-10 22 10v36M10 56h44M22 28h6M36 28h6M22 38h6M36 38h6M28 56V46h8v10"/></svg>',
+media:'<svg viewBox="0 0 64 64"><path d="M12 12h30v40H12zM42 22h10v26a4 4 0 0 1-4 4M18 20h18M18 28h18M18 36h12"/></svg>',
+logi:'<svg viewBox="0 0 64 64"><path d="M6 18h34v28H6zM40 28h12l6 8v10H40zM18 52a5 5 0 1 0 .1 0M48 52a5 5 0 1 0 .1 0"/></svg>',
+vie:'<svg viewBox="0 0 64 64"><path d="M32 54S10 40 10 25a11 11 0 0 1 22-3 11 11 0 0 1 22 3c0 15-22 29-22 29zM32 26v12M26 32h12"/></svg>',
+fin:'<svg viewBox="0 0 64 64"><rect x="8" y="16" width="48" height="32" rx="5"/><path d="M8 26h48M16 38h10"/><circle cx="46" cy="38" r="4"/></svg>'};
+var S=[
+['Pôle Retail','Exploitation de points de vente dans la restauration et les espaces de consommation moderne et de loisir.','retail','#2c4e94,#1d2142'],
+['Pôle Immobilier & Construction','Conception, promotion et réalisation de projets immobiliers et d’infrastructures.','immo','#1d2142,#2c4e94'],
+['Pôle Médias & Presse','Gestion de l’achat média, stratégie de communication multicanal, numérique et presse.','media','#2c4e94,#4a6fb8'],
+['Pôle Logistique','Services logistiques sur mesure, transport national et international, gestion d’entrepôts et supply chain intégrée.','logi','#1d2142,#3a5fa8'],
+['Pôle Economie de la Vie','Développement de solutions de distribution modernes couvrant les secteurs de la santé, l’hygiène, l’alimentation et les produits de grande consommation.','vie','#34569f,#1d2142'],
+['Pôle Fintech','Conception de solutions digitales pour la gestion financière, le paiement électronique et l’inclusion bancaire. Innovation au service de la performance.','fin','#2c4e94,#6f93d6']];
+var P=["2022/11/retail-scaled-740x564.jpg","2022/11/constrtuction-scaled-740x564.jpg","2022/11/press-scaled-740x564.jpg","2022/11/logistics-scaled-740x564.jpg","2025/01/distribution-scaled-740x564.jpg","2025/07/hs-fintech-scaled-740x564.jpg"];
+var Q=["2026/11/WhatsApp-Image-2026-11-18-at-21.51.56.jpeg","2026/11/ONE-RETAIL-post-nov-4-740x600.jpg","2026/10/WhatsApp-Image-2026-10-29-at-15.58.48-740x606.jpeg","2026/10/WhatsApp-Image-2026-10-21-at-11.02.30-740x606.jpeg","2026/10/dahab.png","2026/10/WhatsApp-Image-2026-10-14-at-11.25.56-740x606.jpeg"];
+var U="https://hns.ma/wp-content/uploads/";
+document.getElementById('sg').innerHTML=S.map(function(s,i){var c=s[3].split(',');return '<div class="card"><div class="art" style="background:linear-gradient(135deg,'+c[0]+','+c[1]+');background-image:url('+U+P[i]+'),linear-gradient(135deg,'+c[0]+','+c[1]+');background-size:cover;background-position:center"></div><div class="b"><h3>'+s[0]+'</h3><p>'+s[1]+'</p><a class="more" href="#">En savoir plus →</a></div></div>'}).join('');
+var N=[
+['Novembre 2026','ALERTE FAKE NEWS – Association Marocaine des Investisseurs en Capital (AMIC) : le private equity mérite davantage d’éthique !','Je suis particulièrement surpris et choqué de découvrir une page LinkedIn se présentant comme celle d’un fonds de Private Equity…'],
+['Novembre 2026','H&S Group accompagne l’ambition de croissance de One Retail à horizon 2030','Avec un objectif de 1 000 points de vente et de 10 milliards de dirhams de chiffre d’affaires à l’horizon…'],
+['Octobre 2026','Octobre Rose : H&S Group engagé pour la prévention du cancer du sein','À l’occasion d’Octobre Rose, campagne internationale de sensibilisation à la lutte contre le cancer du sein, H&S Group réaffirme son engagement…'],
+['Octobre 2026','One Retail et Primor signent un partenariat stratégique pour le développement de l’enseigne spécialisée en cosmétique & parfumeries au Maroc','One Retail, plateforme de distribution de H&S Group, annonce la signature d’un partenariat stratégique avec Primor, enseigne espagnole de référence…'],
+['Octobre 2026','Dahab Café poursuit son expansion au Maroc et atteint 115 points de vente','One Retail poursuit le développement de son réseau Dahab Café avec de nouvelles ouvertures à travers le Royaume.'],
+['Octobre 2026','H&S Group renforce son pôle Retail avec l’arrivée d’INTERSPORT au Maroc','À travers sa filiale One Retail, H&S Group annonce l’arrivée de l’enseigne INTERSPORT au Maroc.']];
+document.getElementById('nw').innerHTML=N.map(function(n,i){return '<a class="n" href="#"><img src="'+U+Q[i]+'" alt=""><small>'+n[0]+'</small><h3>'+n[1]+'</h3><p>'+n[2]+'</p><span class="more">En savoir plus →</span></a>'}).join('');
+document.getElementById('tg').onclick=function(){var r=document.documentElement,d=r.getAttribute('data-theme')==='dark'||(!r.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme:dark)').matches);r.setAttribute('data-theme',d?'light':'dark')};
+</script>
+</body>
+</html>
